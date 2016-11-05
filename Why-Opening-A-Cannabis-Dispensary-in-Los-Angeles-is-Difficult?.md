@@ -8,4 +8,4 @@ You are also told about that to start treatment of only those patients who reall
 
 On that given date, your blood and other samples will be taken and the reports of the same will decide about further treatment. If it is found that you really need cannabis treatment, then you are told about what to do next otherwise you need to look for some other option.
 
-About Author - The author of the article belongs to Weedinla, which is a leading web portal that gives you access to the address and contact details of Los Angeles dispensaries and doctors offering cannabis treatment. Here, you can find the perfect cannabis dispensary in Los Angeles.
+**About Author** - The author of the article belongs to Weedinla, which is a leading web portal that gives you access to the address and contact details of Los Angeles dispensaries and doctors offering cannabis treatment. Here, you can find the perfect cannabis dispensary in Los Angeles.
